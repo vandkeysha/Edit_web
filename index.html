@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÉDIT — Gaya tenang, kesan abadi</title>
+
+  <!-- Font dari Google Fonts: Instrument Serif (judul) & Inter (teks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Menghubungkan file CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. BANNER PROMO -->
+  <div class="promo">Pilihan baik, setiap hari. Gratis ongkir untuk pesanan mulai Rp500.000</div>
+
+  <!-- 2. NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="logo">ÉDIT</a>
+
+    <nav class="menu">
+      <a href="#produk">Terbaru</a>
+      <a href="#kategori">Wanita</a>
+      <a href="#kategori">Pria</a>
+      <a href="#cerita">Lifestyle</a>
+      <a href="#produk" class="sale">Sale</a>
+    </nav>
+
+    <div class="search">
+      <span>🔍</span>
+      <input type="text" id="searchInput" placeholder="Cari gaya favoritmu">
+    </div>
+
+    <div class="icons">
+      <button aria-label="Akun">👤</button>
+      <button aria-label="Favorit">♡ <span class="badge" id="wishCount">0</span></button>
+      <button aria-label="Keranjang">🛍 <span class="badge" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <!-- 3. HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <small>THE EVERYDAY EDIT / VOL. 01</small>
+      <h1>Gaya tenang.<br>Kesan abadi.</h1>
+      <p>Esensial yang terasa tepat. Temukan pilihan fashion dan lifestyle untuk menemani setiap harimu.</p>
+      <a href="#produk" class="btn">Jelajahi koleksi ↗</a>
+      <small class="hero-note">Dirancang untuk dipakai. Dibuat untuk bertahan.</small>
+    </div>
+
+    <div class="hero-img">
+      <!-- Ganti dengan fotomu sendiri di folder assets/ -->
+      <img src="assets/Hero editorial photo.png" alt="Model memakai kemeja linen" onerror="this.style.display='none'">
+      <div class="hero-tag"><small>THE LINEN COLLECTION</small>Nyaman, secara alami. ↗</div>
+    </div>
+  </section>
+
+  <!-- 4. KEUNGGULAN -->
+  <section class="perks">
+    <div><strong>Gratis ongkir</strong><span>Belanja mulai Rp500.000</span></div>
+    <div><strong>Kualitas terkurasi</strong><span>Material pilihan, detail bermakna</span></div>
+    <div><strong>Retur 7 hari</strong><span>Belanja tanpa rasa khawatir</span></div>
+    <div><strong>Pembayaran aman</strong><span>Pilihan metode yang fleksibel</span></div>
+  </section>
+
+  <!-- 5. KATEGORI -->
+  <section class="wrap" id="kategori">
+    <h2>Temukan duniamu</h2>
+    <div class="grid-4 cats">
+      <a href="#produk" class="cat"><small>01</small><span>Wanita</span><i>↗</i></a>
+      <a href="#produk" class="cat"><small>02</small><span>Pria</span><i>↗</i></a>
+      <a href="#produk" class="cat"><small>03</small><span>Tas &amp; aksesori</span><i>↗</i></a>
+      <a href="#produk" class="cat"><small>04</small><span>Home &amp; living</span><i>↗</i></a>
+    </div>
+  </section>
+
+  <!-- 6. PRODUK (diisi otomatis oleh JavaScript) -->
+  <section class="wrap" id="produk">
+    <div class="section-head">
+      <div>
+        <h2>Pilihan yang paling dicintai</h2>
+        <p class="muted">Esensial favorit. Siap jadi bagian dari ceritamu.</p>
+      </div>
+      <a href="product.html" class="link">Lihat semua produk ↗</a>
+    </div>
+
+    <div class="grid-4" id="productGrid"></div>
+    <p class="muted empty" id="emptyMsg" hidden>Produk tidak ditemukan. Coba kata kunci lain.</p>
+  </section>
+
+  <!-- 7. CERITA BRAND -->
+  <section class="story" id="cerita">
+    <div class="story-inner">
+      <div class="story-img">
+        <img src="assets/Lifestyle editorial photo.png" alt="Tas kanvas dan kemeja di atas meja" onerror="this.style.display='none'">
+      </div>
+      <div class="story-text">
+        <small>LESS, BUT BETTER</small>
+        <h2>Bukan sekadar barang.<br>Bagian dari keseharian.</h2>
+        <p>Kami percaya pilihan yang baik tidak harus berlebihan. Material jujur, desain sederhana, dan kualitas yang terasa.</p>
+        <a href="#" class="btn">Kenali ÉDIT ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. NEWSLETTER -->
+  <section class="newsletter">
+    <div>
+      <h2>Hal baik, langsung ke inbox-mu.</h2>
+      <p class="muted">Koleksi baru, cerita inspiratif, dan diskon 10% untuk pesanan pertama.</p>
+    </div>
+    <form id="newsForm" novalidate>
+      <div class="row">
+        <input type="email" id="emailInput" placeholder="Alamat email kamu">
+        <button type="submit" class="btn">Daftar ↗</button>
+      </div>
+      <small class="muted" id="formMsg">Dengan mendaftar, kamu menyetujui Kebijakan Privasi kami.</small>
+    </form>
+  </section>
+
+  <!-- 9. FOOTER -->
+  <footer>
+    <div class="foot-top">
+      <div>
+        <a href="#" class="logo">ÉDIT</a>
+        <p class="muted">Lebih sedikit, lebih berarti.<br>Pilihan esensial untuk keseharianmu.</p>
+      </div>
+      <div><h4>Belanja</h4><a href="#">Koleksi terbaru</a><a href="#">Wanita &amp; pria</a><a href="#">Lifestyle</a></div>
+      <div><h4>Bantuan</h4><a href="#">Lacak pesanan</a><a href="#">Pengiriman &amp; retur</a><a href="#">Hubungi kami</a></div>
+      <div><h4>Tentang ÉDIT</h4><a href="#">Cerita kami</a><a href="#">Material &amp; perawatan</a><a href="#">Instagram ↗</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ÉDIT. Semua hak dilindungi.</span>
+      <span><a href="#">Privasi</a> <a href="#">Syarat &amp; ketentuan</a></span>
+    </div>
+  </footer>
+
+  <!-- Menghubungkan file JavaScript (letakkan di paling bawah) -->
+  <script src="script.js"></script>
+</body>
+</html>

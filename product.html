@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semua produk — ÉDIT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- style.css dipakai ulang (navbar, footer, kartu). product.css khusus halaman ini -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+  <div class="promo">Pilihan baik, setiap hari. Gratis ongkir untuk pesanan mulai Rp500.000</div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">ÉDIT</a>
+    <nav class="menu">
+      <a href="product.html">Terbaru</a>
+      <a href="product.html">Wanita</a>
+      <a href="product.html">Pria</a>
+      <a href="product.html">Lifestyle</a>
+      <a href="product.html" class="sale">Sale</a>
+    </nav>
+    <div class="search">
+      <span>🔍</span>
+      <input type="text" id="searchInput" placeholder="Cari gaya favoritmu">
+    </div>
+    <div class="icons">
+      <button aria-label="Akun">👤</button>
+      <button aria-label="Favorit">♡ <span class="badge" id="wishCount">0</span></button>
+      <button aria-label="Keranjang">🛍 <span class="badge" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    <p class="crumb"><a href="index.html">Beranda</a> / Semua produk</p>
+    <h1>Temukan esensialmu.</h1>
+    <p class="muted">Pilihan terkurasi untuk gaya yang terasa seperti dirimu.</p>
+
+    <div class="layout">
+
+      <!-- ===== SIDEBAR FILTER ===== -->
+      <aside class="filters">
+        <div class="filter-head">
+          <h3>Filter</h3>
+          <button id="resetBtn" class="reset">Reset</button>
+        </div>
+
+        <div class="group">
+          <h4>Kategori</h4>
+          <label><input type="checkbox" name="kategori" value="semua" checked> Semua produk</label>
+          <label><input type="checkbox" name="kategori" value="wanita"> Wanita</label>
+          <label><input type="checkbox" name="kategori" value="pria"> Pria</label>
+          <label><input type="checkbox" name="kategori" value="tas"> Tas &amp; aksesori</label>
+          <label><input type="checkbox" name="kategori" value="home"> Home &amp; living</label>
+        </div>
+
+        <div class="group">
+          <h4>Rentang harga</h4>
+          <p class="muted" id="priceLabel">Rp100.000 — Rp750.000</p>
+          <input type="range" id="priceRange" min="100000" max="750000" step="10000" value="750000">
+        </div>
+
+        <div class="group">
+          <h4>Warna</h4>
+          <div class="swatches">
+            <button class="swatch" data-warna="krem"   style="background:#c9c1ae" aria-label="Krem"></button>
+            <button class="swatch" data-warna="putih"  style="background:#f3f1e8" aria-label="Putih"></button>
+            <button class="swatch" data-warna="hijau"  style="background:#3d4a30" aria-label="Hijau"></button>
+            <button class="swatch" data-warna="coklat" style="background:#9a7355" aria-label="Coklat"></button>
+            <button class="swatch" data-warna="hitam"  style="background:#26261f" aria-label="Hitam"></button>
+          </div>
+        </div>
+
+        <div class="group">
+          <h4>Ukuran</h4>
+          <div class="sizes">
+            <button class="size" data-ukuran="S">S</button>
+            <button class="size" data-ukuran="M">M</button>
+            <button class="size" data-ukuran="L">L</button>
+            <button class="size" data-ukuran="XL">XL</button>
+          </div>
+        </div>
+
+        <div class="group">
+          <h4>Rating</h4>
+          <label><input type="checkbox" id="ratingCheck"> ★ 4 ke atas</label>
+        </div>
+      </aside>
+
+      <!-- ===== DAFTAR PRODUK ===== -->
+      <section>
+        <div class="toolbar">
+          <span class="muted" id="countTop">4 produk</span>
+          <select id="sortSelect" aria-label="Urutkan">
+            <option value="rekomendasi">Urutkan: Rekomendasi</option>
+            <option value="murah">Harga: terendah</option>
+            <option value="mahal">Harga: tertinggi</option>
+            <option value="rating">Rating tertinggi</option>
+          </select>
+        </div>
+
+        <div class="grid-2" id="productGrid"></div>
+        <p class="muted empty" id="emptyMsg" hidden>Tidak ada produk yang cocok. Coba ubah atau reset filter.</p>
+        <p class="muted" id="countBottom"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot-top">
+      <div>
+        <a href="index.html" class="logo">ÉDIT</a>
+        <p class="muted">Lebih sedikit, lebih berarti.<br>Pilihan esensial untuk keseharianmu.</p>
+      </div>
+      <div><h4>Belanja</h4><a href="#">Koleksi terbaru</a><a href="#">Wanita &amp; pria</a><a href="#">Lifestyle</a></div>
+      <div><h4>Bantuan</h4><a href="#">Lacak pesanan</a><a href="#">Pengiriman &amp; retur</a><a href="#">Hubungi kami</a></div>
+      <div><h4>Tentang ÉDIT</h4><a href="#">Cerita kami</a><a href="#">Material &amp; perawatan</a><a href="#">Instagram ↗</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ÉDIT. Semua hak dilindungi.</span>
+      <span><a href="#">Privasi</a> <a href="#">Syarat &amp; ketentuan</a></span>
+    </div>
+  </footer>
+
+  <script src="product.js"></script>
+</body>
+</html>
